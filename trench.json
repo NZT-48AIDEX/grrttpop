@@ -1,0 +1,282 @@
+{
+  "network": {
+    "tps": 1356,
+    "epoch": 1106,
+    "epochPercent": 22
+  },
+  "ecosystem": {
+    "tokens": 40,
+    "rising": 14,
+    "topGainers": [
+      {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.04793036,
+        "change24h": 48.65735,
+        "change1h": -4.5831,
+        "change7d": 51.2186,
+        "marketCap": 378930057,
+        "trend": {
+          "spark": "▃▃▂▂▂▂▁▁▆▄▄█",
+          "shape": "climbing, at its weekly high",
+          "direction": "up",
+          "divergent": false,
+          "weekPct": 58.44,
+          "dayPct": 45.31,
+          "rangePct": 93.71,
+          "posInRange": 1,
+          "high": 0.047754274726239644,
+          "low": 0.02465205281090561,
+          "points": 168
+        }
+      },
+      {
+        "id": "pax-gold",
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3748.46,
+        "change24h": 0.21507,
+        "change1h": -0.0518,
+        "change7d": 2.9492,
+        "marketCap": 1676582031,
+        "trend": {
+          "spark": "▃▃▄▂▃▁▂▃▇▄██",
+          "shape": "climbing, at its weekly high",
+          "direction": "up",
+          "divergent": false,
+          "weekPct": 3.04,
+          "dayPct": 0.36,
+          "rangePct": 5.54,
+          "posInRange": 0.92,
+          "high": 3768.3545143727733,
+          "low": 3570.4733138765864,
+          "points": 168
+        }
+      },
+      {
+        "id": "open-usd",
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 1,
+        "change24h": 0.08842,
+        "change1h": -0.0566,
+        "change7d": 0.0865,
+        "marketCap": 1486935324,
+        "trend": {
+          "spark": "▇▇▇▃▂█▁▁▂▄▂▂",
+          "shape": "chopping sideways",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": 0.18,
+          "dayPct": 0.15,
+          "rangePct": 2.07,
+          "posInRange": 0.22,
+          "high": 1.0174019659035063,
+          "low": 0.9967759947538247,
+          "points": 168
+        }
+      },
+      {
+        "id": "payfi-strategy-token-usdc",
+        "symbol": "PSTUSDC",
+        "name": "PayFi Strategy Token USDC",
+        "price": 1.15,
+        "change24h": 0.0488,
+        "change1h": 0.0117,
+        "change7d": 0.1265,
+        "marketCap": 411745149,
+        "trend": {
+          "spark": "▁▂▂▁▂▅▅▄▃▂▆█",
+          "shape": "flat all week",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": 0.12,
+          "dayPct": 0.07,
+          "rangePct": 0.15,
+          "posInRange": 1,
+          "high": 1.1505233209834849,
+          "low": 1.148813755241766,
+          "points": 168
+        }
+      },
+      {
+        "id": "usd-coin",
+        "symbol": "USDC",
+        "name": "USDC",
+        "price": 0.999536,
+        "change24h": 0.02525,
+        "change1h": 0.0057,
+        "change7d": -0.0269,
+        "marketCap": 68825572264,
+        "trend": {
+          "spark": "██▆▅▅▆▆▄▂▁▃▆",
+          "shape": "flat all week",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": -0.03,
+          "dayPct": 0.04,
+          "rangePct": 0.16,
+          "posInRange": 0.37,
+          "high": 1.0005463173560614,
+          "low": 0.9989751632373648,
+          "points": 168
+        }
+      }
+    ],
+    "topLosers": [
+      {
+        "id": "injective-protocol",
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.75,
+        "change24h": -20.29735,
+        "change1h": 4.1692,
+        "change7d": -20.8918,
+        "marketCap": 475084689,
+        "trend": {
+          "spark": "██▇▇██████▆▁",
+          "shape": "falling, at its weekly low",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -24,
+          "dayPct": -23.31,
+          "rangePct": 41.01,
+          "posInRange": 0.09,
+          "high": 6.3705293602340065,
+          "low": 4.517746615327198,
+          "points": 168
+        }
+      },
+      {
+        "id": "jupiter-exchange-solana",
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.183326,
+        "change24h": -16.01195,
+        "change1h": 4.2224,
+        "change7d": -20.6031,
+        "marketCap": 608526293,
+        "trend": {
+          "spark": "▇██████▆▅▇▄▁",
+          "shape": "falling",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -23.47,
+          "dayPct": -18.29,
+          "rangePct": 46.85,
+          "posInRange": 0.11,
+          "high": 0.2518421332348342,
+          "low": 0.1715006064086435,
+          "points": 168
+        }
+      },
+      {
+        "id": "pump-fun",
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.00214156,
+        "change24h": -14.323,
+        "change1h": 3.8102,
+        "change7d": -12.8186,
+        "marketCap": 751340053,
+        "trend": {
+          "spark": "▄▅▅▆███▇▅▅▃▁",
+          "shape": "falling, at its weekly low",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -15.4,
+          "dayPct": -15.33,
+          "rangePct": 42.84,
+          "posInRange": 0.05,
+          "high": 0.0029869267715255388,
+          "low": 0.0020911571700486767,
+          "points": 168
+        }
+      },
+      {
+        "id": "render-token",
+        "symbol": "RENDER",
+        "name": "Render",
+        "price": 0.995723,
+        "change24h": -13.44785,
+        "change1h": 2.7521,
+        "change7d": -22.852,
+        "marketCap": 554442025,
+        "trend": {
+          "spark": "███▇███▇▆▆▃▁",
+          "shape": "falling, at its weekly low",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -24.8,
+          "dayPct": -14.04,
+          "rangePct": 37.91,
+          "posInRange": 0.06,
+          "high": 1.3417525032712696,
+          "low": 0.9729198932502455,
+          "points": 168
+        }
+      },
+      {
+        "id": "aave",
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 75.37,
+        "change24h": -12.79883,
+        "change1h": 3.4312,
+        "change7d": -17.2147,
+        "marketCap": 1164160955,
+        "trend": {
+          "spark": "▆▆▇▇███▇▆▆▃▁",
+          "shape": "falling, at its weekly low",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -19.3,
+          "dayPct": -13.98,
+          "rangePct": 36.88,
+          "posInRange": 0.09,
+          "high": 98.64843218942953,
+          "low": 72.0697608162788,
+          "points": 168
+        }
+      }
+    ],
+    "week": {
+      "spark": "▇▇█▇▇████▇▆▆▆▅▁▁",
+      "shape": "falling",
+      "direction": "down",
+      "divergent": false,
+      "weekPct": -6.98,
+      "dayPct": -3.88,
+      "rangePct": 11.65,
+      "posInRange": 0.17,
+      "high": 1.0181184422064338,
+      "low": 0.9119211270061977,
+      "points": 168,
+      "coinsCounted": 40,
+      "breadth": {
+        "up": 2,
+        "down": 16,
+        "flat": 22,
+        "divergent": 0
+      },
+      "shapes": {
+        "flat all week": 21,
+        "falling, at its weekly low": 13,
+        "climbing, at its weekly high": 2,
+        "chopping sideways": 1,
+        "falling": 3
+      }
+    }
+  },
+  "wallet": null,
+  "data": {
+    "source": "solana-rpc.publicnode.com + coingecko",
+    "asOf": "2026-12-05T18:58:29.784Z",
+    "ageMs": 799,
+    "synthetic": false,
+    "harness": null,
+    "note": null
+  },
+  "note": "read-only — no keys, no signatures, no transactions. not financial advice."
+}

@@ -1,0 +1,24 @@
+the trench — solana, live
+
+source: solana-rpc.publicnode.com + coingecko · 2026-12-05T18:58:29.784Z, 1s ago
+
+mainnet: 1,356 tps — this is literally the speed of the water here
+epoch 1106 · 22% through  ████················
+
+the spl ecosystem: 40 tokens, 14 rising
+  ↑ STRK       +48.66%  $0.0479      ▃▃▂▂▂▂▁▁▆▄▄█
+  ↑ PAXG        +0.22%  $3,748       ▃▃▄▂▃▁▂▃▇▄██
+  ↑ OUSD        +0.09%  $1.00        ▇▇▇▃▂█▁▁▂▄▂▂
+  ↑ PSTUSDC     +0.05%  $1.15        ▁▂▂▁▂▅▅▄▃▂▆█
+  ↑ USDC        +0.03%  $0.9995      ██▆▅▅▆▆▄▂▁▃▆
+  ↓ INJ        -20.30%  $4.75        ██▇▇██████▆▁
+  ↓ JUP        -16.01%  $0.1833      ▇██████▆▅▇▄▁
+  ↓ PUMP       -14.32%  $0.002142    ▄▅▅▆███▇▅▅▃▁
+  ↓ RENDER     -13.45%  $0.9957      ███▇███▇▆▆▃▁
+  ↓ AAVE       -12.80%  $75.37       ▆▆▇▇███▇▆▆▃▁
+
+the week — 7 days, hourly, 40 of them
+  the ecosystem as one      ▇▇█▇▇████▇▆▆▆▅▁▁  -6.98% — falling
+  2 up · 16 down · 22 sideways
+
+read-only — no keys, no signatures, no transactions. not financial advice.

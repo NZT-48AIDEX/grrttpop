@@ -1,0 +1,36 @@
+the reef — the live crypto market, as an ocean
+
+source: coingecko · 2026-12-05T18:58:29.740Z, 1s ago
+
+50 creatures. 14 rising, 36 falling.
+mood: 9 😱
+total market $1.64T · -13.16% 24h
+heartbeat: n/a — a snapshot has no socket; the live trade pulses only exist in a browser
+
+depth bands (size = market cap · colour = 24h move · twitch = volatility)
+  the shallows · blue chips
+     10 creatures  ██████··············  3 up / 7 down · median -6.34%
+  mid waters · majors
+     15 creatures  ████················  3 up / 12 down · median -10.59%
+  the deep · small caps
+     25 creatures  ██████··············  8 up / 17 down · median -1.44%
+
+the week — 7 days, hourly, 50 of them
+  the reef as one creature  ▇▇██████▇▅▆▅▅▃▁▁  -9.01% — falling, at its weekly low
+  4 up · 28 down · 18 sideways · 1 spent the week going one way and today the other
+
+biggest movers
+  ↑ FIGR_HEL…   +0.31%  $1.04        ▇█▄▃▄▆▅▆▂▁▁▂
+  ↑ USDD        +0.25%  $0.9987      ███▆▆▇▇▅▃▂▁▆
+  ↑ PAXG        +0.22%  $3,748       ▃▃▄▂▃▁▂▃▇▄██
+  ↑ OUSD        +0.09%  $1.00        ▇▇▇▃▂█▁▁▂▄▂▂
+  ↑ U           +0.07%  $0.9993      ▇██▅▅▅▄▂▃▁▁▄
+  ↓ BCH        -19.86%  $154.80      ████████▇▇▄▁
+  ↓ XMR        -19.78%  $253.51      ██▇▆▇▇▇▆▅▅▃▁
+  ↓ DOGE       -19.34%  $0.0436      ▇▇▇████▇▆▇▄▁
+  ↓ LTC        -16.38%  $31.83       ███████▇▆▅▃▁
+  ↓ ETH        -13.97%  $1,327       ▇▇█▇███▇▆▆▄▁  🔥 trending
+
+trending on coingecko: bitcoin, algorand, starknet, nervos-network, quantum-resistant-ledger, quantus, ethereum, pudgy-penguins
+
+market data only — no trading, no custody, not financial advice
