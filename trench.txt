@@ -1,0 +1,24 @@
+the trench — solana, live
+
+source: solana-rpc.publicnode.com + coingecko · 2026-12-12T09:32:51.919Z, 0s ago
+
+mainnet: 1,279 tps — this is literally the speed of the water here
+epoch 1112 · 40% through  ████████············
+
+the spl ecosystem: 40 tokens, 28 rising
+  ↑ ENA         +6.29%  $0.0993      ▁▁▃▂▂▃█▆▆▄▄▅
+  ↑ LINK        +2.89%  $7.24        ▄▅██▆▆▃▆▆▃▁▃  ← 7d: down on the week, bouncing
+  ↑ FBTC        +2.47%  $47,659      ▁▁▄▅▅▅▆█▇▅▄▅
+  ↑ CBBTC       +2.35%  $47,634      ▁▁▄▅▅▅▆█▇▅▄▅
+  ↑ WBTC        +2.30%  $47,636      ▁▁▄▆▅▅▆█▇▅▅▅
+  ↓ AAVE        -1.70%  $86.67       ▁▂▅▅▅▇▇███▇▆  ← 7d: up on the week, sliding back
+  ↓ RENDER      -1.27%  $1.05        ▁▁▅▆▅▇▅▇█▆▄▄
+  ↓ PUMP        -1.18%  $0.002314    ▁▁▅▆▄▆▅██▇▅▅
+  ↓ EURC        -0.46%  $1.08        ▂▁▂▆▇▇▇██▁▂▁
+  ↓ USDY        -0.08%  $1.16        ▁▁▂▅▇▇▆▆█▅█▄
+
+the week — 7 days, hourly, 40 of them
+  the ecosystem as one      ▁▂▄▇▇▆▆▆▆███▆▄▄▅  +1.30% — chopping sideways
+  8 up · 1 down · 31 sideways · 2 spent the week going one way and today the other
+
+read-only — no keys, no signatures, no transactions. not financial advice.
