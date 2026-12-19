@@ -1,0 +1,36 @@
+the reef — the live crypto market, as an ocean
+
+source: coingecko · 2026-12-19T19:49:40.835Z, 0s ago
+
+50 creatures. 44 rising, 6 falling.
+mood: 12 😱
+total market $1.77T · -0.82% 24h
+heartbeat: n/a — a snapshot has no socket; the live trade pulses only exist in a browser
+
+depth bands (size = market cap · colour = 24h move · twitch = volatility)
+  the shallows · blue chips
+     10 creatures  ████████████████████  10 up / 0 down · median +2.13%
+  mid waters · majors
+     15 creatures  ███████████████████·  14 up / 1 down · median +1.95%
+  the deep · small caps
+     25 creatures  ████████████████····  20 up / 5 down · median +0.06%
+
+the week — 7 days, hourly, 50 of them
+  the reef as one creature  ▅▅▄▂▂▂▂▁▂▄▆▄▄▆██  +1.69% — chopping sideways
+  19 up · 9 down · 22 sideways · 6 spent the week going one way and today the other
+
+biggest movers
+  ↑ ENA         +9.76%  $0.1286      ▁▁▂▁▁▁▁▃▆▆▇█  🔥 trending
+  ↑ TAO         +9.60%  $177.13      ▁▁▁▂▁▁▂▃▅▄▅█  🔥 trending
+  ↑ PEPE        +9.52%  $0.000004    ▂▂▂▁▁▁▂▃▅▄▆█
+  ↑ UNI         +6.86%  $4.47        ▂▃▃▂▁▁▁▂▄▃▆█
+  ↑ LTC         +5.36%  $43.61       ▂▂▂▂▁▄▄▂▅▃▆█
+  ↓ BTW         -6.29%  $3.39        ██▇▇▅▁▃▂▂▂▂▂
+  ↓ LEO         -0.77%  $8.92        ▇██▇▇▆▆▃▁▁▁▁
+  ↓ CRO         -0.66%  $0.0346      ▃▁▃█▃▂▁▂▅▆▆▅  ← 7d: up on the week, sliding back
+  ↓ EURSAFO     -0.15%  $1.09        ███▆▅▇▂▁▃▄▁▁
+  ↓ USDY        -0.01%  $1.16        ▁▁▂▅▄▃▅████▇
+
+trending on coingecko: starknet, natix-network, bittensor, bitcoin, morpho, venice-token, pons, ethereum
+
+market data only — no trading, no custody, not financial advice

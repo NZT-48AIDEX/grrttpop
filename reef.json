@@ -1,0 +1,350 @@
+{
+  "coins": 50,
+  "bands": [
+    {
+      "band": 0,
+      "name": "the shallows · blue chips",
+      "creatures": 10,
+      "rising": 10,
+      "falling": 0,
+      "medianChange24h": 2.13
+    },
+    {
+      "band": 1,
+      "name": "mid waters · majors",
+      "creatures": 15,
+      "rising": 14,
+      "falling": 1,
+      "medianChange24h": 1.95
+    },
+    {
+      "band": 2,
+      "name": "the deep · small caps",
+      "creatures": 25,
+      "rising": 20,
+      "falling": 5,
+      "medianChange24h": 0.06
+    }
+  ],
+  "rising": 44,
+  "falling": 6,
+  "biggestGainers": [
+    {
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "price": 0.128594,
+      "change24h": 9.75533,
+      "change1h": 1.8523,
+      "change7d": 28.1702,
+      "marketCap": 1748071410,
+      "rank": 46,
+      "trending": true,
+      "trend": {
+        "spark": "▁▁▂▁▁▁▁▃▆▆▇█",
+        "shape": "climbing, at its weekly high",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 29.28,
+        "dayPct": 8.45,
+        "rangePct": 31.69,
+        "posInRange": 0.95,
+        "high": 0.1265856756243646,
+        "low": 0.09612345175863406,
+        "points": 168
+      }
+    },
+    {
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "price": 177.13,
+      "change24h": 9.59733,
+      "change1h": -0.0223,
+      "change7d": 21.0192,
+      "marketCap": 2078303878,
+      "rank": 40,
+      "trending": true,
+      "trend": {
+        "spark": "▁▁▁▂▁▁▂▃▅▄▅█",
+        "shape": "climbing, at its weekly high",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 21.77,
+        "dayPct": 8.59,
+        "rangePct": 28.05,
+        "posInRange": 0.91,
+        "high": 182.0082770259242,
+        "low": 142.13414595450948,
+        "points": 168
+      }
+    },
+    {
+      "id": "pepe",
+      "symbol": "PEPE",
+      "name": "Pepe",
+      "price": 0.00000416,
+      "change24h": 9.5244,
+      "change1h": 0.8674,
+      "change7d": 14.4227,
+      "marketCap": 1748380529,
+      "rank": 47,
+      "trending": false,
+      "trend": {
+        "spark": "▂▂▂▁▁▁▂▃▅▄▆█",
+        "shape": "climbing",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 16.16,
+        "dayPct": 7.8,
+        "rangePct": 24.98,
+        "posInRange": 0.83,
+        "high": 0.000004241315134171236,
+        "low": 0.000003393551224894929,
+        "points": 168
+      }
+    },
+    {
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "price": 4.47,
+      "change24h": 6.85584,
+      "change1h": 0.1876,
+      "change7d": 16.7862,
+      "marketCap": 2708981176,
+      "rank": 29,
+      "trending": false,
+      "trend": {
+        "spark": "▂▃▃▂▁▁▁▂▄▃▆█",
+        "shape": "climbing, at its weekly high",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 17.41,
+        "dayPct": 6.94,
+        "rangePct": 21.67,
+        "posInRange": 0.93,
+        "high": 4.495303336989392,
+        "low": 3.69451878407866,
+        "points": 168
+      }
+    },
+    {
+      "id": "litecoin",
+      "symbol": "LTC",
+      "name": "Litecoin",
+      "price": 43.61,
+      "change24h": 5.36434,
+      "change1h": 0.441,
+      "change7d": 8.1289,
+      "marketCap": 3399331722,
+      "rank": 23,
+      "trending": false,
+      "trend": {
+        "spark": "▂▂▂▂▁▄▄▂▅▃▆█",
+        "shape": "climbing, at its weekly high",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 8.45,
+        "dayPct": 3.9,
+        "rangePct": 12.87,
+        "posInRange": 0.91,
+        "high": 43.501454131128625,
+        "low": 38.54107580351245,
+        "points": 168
+      }
+    }
+  ],
+  "biggestLosers": [
+    {
+      "id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "price": 3.39,
+      "change24h": -6.29466,
+      "change1h": -2.8015,
+      "change7d": -24.9076,
+      "marketCap": 2436717270,
+      "rank": 34,
+      "trending": false,
+      "trend": {
+        "spark": "██▇▇▅▁▃▂▂▂▂▂",
+        "shape": "falling",
+        "direction": "down",
+        "divergent": false,
+        "weekPct": -22.71,
+        "dayPct": -3.55,
+        "rangePct": 42.67,
+        "posInRange": 0.2,
+        "high": 4.602682261157284,
+        "low": 3.2261064329827644,
+        "points": 168
+      }
+    },
+    {
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
+      "price": 8.92,
+      "change24h": -0.76918,
+      "change1h": -0.0436,
+      "change7d": -4.6022,
+      "marketCap": 8205445076,
+      "rank": 12,
+      "trending": false,
+      "trend": {
+        "spark": "▇██▇▇▆▆▃▁▁▁▁",
+        "shape": "falling, at its weekly low",
+        "direction": "down",
+        "divergent": false,
+        "weekPct": -5.11,
+        "dayPct": -0.72,
+        "rangePct": 10.37,
+        "posInRange": 0.05,
+        "high": 9.800868023332447,
+        "low": 8.880268232893185,
+        "points": 168
+      }
+    },
+    {
+      "id": "crypto-com-chain",
+      "symbol": "CRO",
+      "name": "Cronos",
+      "price": 0.03457186,
+      "change24h": -0.66043,
+      "change1h": -0.1003,
+      "change7d": 1.9621,
+      "marketCap": 1838173400,
+      "rank": 43,
+      "trending": false,
+      "trend": {
+        "spark": "▃▁▃█▃▂▁▂▅▆▆▅",
+        "shape": "up on the week, sliding back",
+        "direction": "up",
+        "divergent": true,
+        "weekPct": 2.45,
+        "dayPct": -1.46,
+        "rangePct": 15.93,
+        "posInRange": 0.51,
+        "high": 0.037150509063669755,
+        "low": 0.032044768094472986,
+        "points": 168
+      }
+    },
+    {
+      "id": "spiko-amundi-overnight-swap-fund-eur",
+      "symbol": "EURSAFO",
+      "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+      "price": 1.088,
+      "change24h": -0.14675,
+      "change1h": 0,
+      "change7d": -0.9982,
+      "marketCap": 2317126108,
+      "rank": 37,
+      "trending": false,
+      "trend": {
+        "spark": "███▆▅▇▂▁▃▄▁▁",
+        "shape": "flat all week",
+        "direction": "flat",
+        "divergent": false,
+        "weekPct": -1,
+        "dayPct": -0.11,
+        "rangePct": 1.15,
+        "posInRange": 0.06,
+        "high": 1.1000816812747027,
+        "low": 1.0875723085848847,
+        "points": 168
+      }
+    },
+    {
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
+      "price": 1.16,
+      "change24h": -0.00575,
+      "change1h": -0.0021,
+      "change7d": 0.1774,
+      "marketCap": 2378555560,
+      "rank": 36,
+      "trending": false,
+      "trend": {
+        "spark": "▁▁▂▅▄▃▅████▇",
+        "shape": "flat all week",
+        "direction": "flat",
+        "divergent": false,
+        "weekPct": 0.23,
+        "dayPct": 0.01,
+        "rangePct": 0.27,
+        "posInRange": 0.94,
+        "high": 1.1572261683613507,
+        "low": 1.1540671803323295,
+        "points": 168
+      }
+    }
+  ],
+  "trending": [
+    "starknet",
+    "natix-network",
+    "bittensor",
+    "bitcoin",
+    "morpho",
+    "venice-token",
+    "pons",
+    "ethereum",
+    "antseed",
+    "aero",
+    "useless-3",
+    "initia",
+    "ethena",
+    "aave",
+    "geodnet"
+  ],
+  "mood": {
+    "value": 12,
+    "emoji": "😱"
+  },
+  "week": {
+    "spark": "▅▅▄▂▂▂▂▁▂▄▆▄▄▆██",
+    "shape": "chopping sideways",
+    "direction": "flat",
+    "divergent": false,
+    "weekPct": 1.69,
+    "dayPct": 1.06,
+    "rangePct": 7.48,
+    "posInRange": 0.89,
+    "high": 1.024892469615983,
+    "low": 0.9535769497348102,
+    "points": 140,
+    "coinsCounted": 50,
+    "breadth": {
+      "up": 19,
+      "down": 9,
+      "flat": 22,
+      "divergent": 6
+    },
+    "shapes": {
+      "chopping sideways": 7,
+      "climbing": 12,
+      "flat all week": 15,
+      "climbing, at its weekly high": 6,
+      "down on the week, bouncing": 3,
+      "falling, at its weekly low": 1,
+      "dumped and bought back": 2,
+      "falling": 3,
+      "up on the week, sliding back": 1
+    }
+  },
+  "global": {
+    "totalMcap": 1767434446372.383,
+    "change24h": -0.820792980453171
+  },
+  "data": {
+    "source": "coingecko",
+    "asOf": "2026-12-19T19:49:40.835Z",
+    "ageMs": 434,
+    "synthetic": false,
+    "harness": null,
+    "note": null
+  },
+  "note": "market data only — no trading, no custody, not financial advice"
+}
