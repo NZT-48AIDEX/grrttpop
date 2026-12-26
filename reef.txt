@@ -1,0 +1,36 @@
+the reef — the live crypto market, as an ocean
+
+source: coingecko · 2026-12-26T19:42:53.547Z, 0s ago
+
+50 creatures. 23 rising, 27 falling.
+mood: 15 😱
+total market $1.80T · -4.43% 24h
+heartbeat: n/a — a snapshot has no socket; the live trade pulses only exist in a browser
+
+depth bands (size = market cap · colour = 24h move · twitch = volatility)
+  the shallows · blue chips
+     10 creatures  ████████············  4 up / 6 down · median -0.01%
+  mid waters · majors
+     15 creatures  █████████···········  7 up / 8 down · median -0.01%
+  the deep · small caps
+     25 creatures  ██████████··········  12 up / 13 down · median +0.00%
+
+the week — 7 days, hourly, 50 of them
+  the reef as one creature  ▁▁▁▃▃▂▃▄▆▇▇█▇█▇▇  +3.57% — up on the week, sliding back
+  10 up · 12 down · 28 sideways · 2 spent the week going one way and today the other
+
+biggest movers
+  ↑ TAO        +11.25%  $187.40      █▆▄▂▂▁▁▄▄▄▅▇  🔥 trending
+  ↑ CC          +4.88%  $0.0898      ▁▁▁▁▄▅▃▃▄▅▇█
+  ↑ VVV         +2.86%  $33.17       ▁▄▃▁▁▁▂▇█▇▆▇  🔥 trending
+  ↑ FIGR_HEL…   +1.61%  $1.08        ▇█▁▁▄▅▅▃▃▅▆█
+  ↑ UNI         +1.45%  $4.48        █▇▅▂▁▂▁▅▇█▆▆  🔥 trending
+  ↓ XMR         -3.57%  $389.63      ▄▄▃▃▃▃▁▃▄▆██  ← 7d: up on the week, sliding back
+  ↓ AVAX        -2.55%  $5.75        █▇▅▂▁▁▁▄▆▇▅▂
+  ↓ SUI         -1.77%  $0.5718      █▇▅▂▁▂▂▃▅▇▅▄
+  ↓ XLM         -1.75%  $0.1158      ▇▆▃▁▁▂▃▄▇█▇▄
+  ↓ DOGE        -1.59%  $0.0491      ▆▆▂▁▁▆▅▇██▇▅
+
+trending on coingecko: official-trump, tau-fa, ripple, bittensor, ethereum, bitcoin, starknet, zcash
+
+market data only — no trading, no custody, not financial advice

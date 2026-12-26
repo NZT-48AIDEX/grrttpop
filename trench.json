@@ -1,0 +1,282 @@
+{
+  "network": {
+    "tps": 2360,
+    "epoch": 1125,
+    "epochPercent": 74
+  },
+  "ecosystem": {
+    "tokens": 40,
+    "rising": 15,
+    "topGainers": [
+      {
+        "id": "canton-network",
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.089759,
+        "change24h": 4.8808,
+        "change1h": -0.2343,
+        "change7d": 15.1491,
+        "marketCap": 3616026950,
+        "trend": {
+          "spark": "▁▁▁▁▄▅▃▃▄▅▇█",
+          "shape": "climbing",
+          "direction": "up",
+          "divergent": false,
+          "weekPct": 15.28,
+          "dayPct": 3.33,
+          "rangePct": 22.78,
+          "posInRange": 0.85,
+          "high": 0.09224568748387871,
+          "low": 0.07512909014410583,
+          "points": 168
+        }
+      },
+      {
+        "id": "pancakeswap-token",
+        "symbol": "CAKE",
+        "name": "PancakeSwap",
+        "price": 1.52,
+        "change24h": 1.44953,
+        "change1h": 0.3496,
+        "change7d": 6.0495,
+        "marketCap": 530162344,
+        "trend": {
+          "spark": "▃▂▂▁▁▃▃▄▆███",
+          "shape": "climbing",
+          "direction": "up",
+          "divergent": false,
+          "weekPct": 5.45,
+          "dayPct": 1.07,
+          "rangePct": 10.89,
+          "posInRange": 0.84,
+          "high": 1.5434019634886509,
+          "low": 1.3917749084582756,
+          "points": 168
+        }
+      },
+      {
+        "id": "ethena",
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.12823,
+        "change24h": 0.86116,
+        "change1h": 0.3603,
+        "change7d": 3.1099,
+        "marketCap": 1744263498,
+        "trend": {
+          "spark": "▇▅▄▂▁▁▂▅▇█▆▆",
+          "shape": "chopping sideways",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": 1.13,
+          "dayPct": 0.6,
+          "rangePct": 19.73,
+          "posInRange": 0.58,
+          "high": 0.13814627147235686,
+          "low": 0.11538561745821128,
+          "points": 168
+        }
+      },
+      {
+        "id": "societe-generale-forge-eurcv",
+        "symbol": "EURCV",
+        "name": "EUR CoinVertible",
+        "price": 1.07,
+        "change24h": 0.16887,
+        "change1h": 0.0014,
+        "change7d": 0.3283,
+        "marketCap": 714966802,
+        "trend": {
+          "spark": "▁▁▅███▄▄██▆█",
+          "shape": "flat all week",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": 0.3,
+          "dayPct": 0.15,
+          "rangePct": 0.5,
+          "posInRange": 0.78,
+          "high": 1.0709859211102963,
+          "low": 1.0656287090461551,
+          "points": 168
+        }
+      },
+      {
+        "id": "aave",
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 94.62,
+        "change24h": 0.13308,
+        "change1h": 0.0661,
+        "change7d": -0.136,
+        "marketCap": 1461658545,
+        "trend": {
+          "spark": "██▅▂▂▁▁▃▆█▇▆",
+          "shape": "chopping sideways",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": -0.49,
+          "dayPct": 0.23,
+          "rangePct": 10.96,
+          "posInRange": 0.57,
+          "high": 98.99407494969863,
+          "low": 89.21936934291661,
+          "points": 168
+        }
+      }
+    ],
+    "topLosers": [
+      {
+        "id": "gatechain-token",
+        "symbol": "GT",
+        "name": "Gate",
+        "price": 6.19,
+        "change24h": -1.89893,
+        "change1h": 0.3259,
+        "change7d": -3.2678,
+        "marketCap": 724723053,
+        "trend": {
+          "spark": "██▅▁▁▄▃▃▆▅▄▃",
+          "shape": "falling",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -3.53,
+          "dayPct": -1.68,
+          "rangePct": 5.4,
+          "posInRange": 0.15,
+          "high": 6.489735631912953,
+          "low": 6.1574258626031995,
+          "points": 168
+        }
+      },
+      {
+        "id": "render-token",
+        "symbol": "RENDER",
+        "name": "Render",
+        "price": 1.023,
+        "change24h": -1.85094,
+        "change1h": 0.4248,
+        "change7d": -4.9876,
+        "marketCap": 569070028,
+        "trend": {
+          "spark": "█▇▅▂▁▂▂▄▆▆▅▃",
+          "shape": "falling",
+          "direction": "down",
+          "divergent": false,
+          "weekPct": -5.3,
+          "dayPct": -2.55,
+          "rangePct": 13.43,
+          "posInRange": 0.35,
+          "high": 1.1023823140377296,
+          "low": 0.9718621896850361,
+          "points": 168
+        }
+      },
+      {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.060362,
+        "change24h": -1.61319,
+        "change1h": 0.6584,
+        "change7d": 32.2123,
+        "marketCap": 487414635,
+        "trend": {
+          "spark": "▁▃▃▂▁▄▄▅███▇",
+          "shape": "climbing",
+          "direction": "up",
+          "divergent": false,
+          "weekPct": 33.55,
+          "dayPct": -0.41,
+          "rangePct": 52.08,
+          "posInRange": 0.7,
+          "high": 0.06701464360026431,
+          "low": 0.04406417627393774,
+          "points": 168
+        }
+      },
+      {
+        "id": "jito-staked-sol",
+        "symbol": "JITOSOL",
+        "name": "Jito Staked SOL",
+        "price": 79.23,
+        "change24h": -1.39929,
+        "change1h": 0.477,
+        "change7d": 1.4007,
+        "marketCap": 585898422,
+        "trend": {
+          "spark": "▅▅▃▁▁▃▃▄▇█▇▅",
+          "shape": "chopping sideways",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": 0.68,
+          "dayPct": -1.63,
+          "rangePct": 9.98,
+          "posInRange": 0.59,
+          "high": 82.04706507919065,
+          "low": 74.60337299398213,
+          "points": 168
+        }
+      },
+      {
+        "id": "solana",
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 60.18,
+        "change24h": -1.37168,
+        "change1h": 0.5104,
+        "change7d": 1.3397,
+        "marketCap": 35903246518,
+        "trend": {
+          "spark": "▅▅▃▁▁▃▃▄▆█▇▅",
+          "shape": "chopping sideways",
+          "direction": "flat",
+          "divergent": false,
+          "weekPct": 0.57,
+          "dayPct": -1.61,
+          "rangePct": 10.01,
+          "posInRange": 0.59,
+          "high": 62.356540461954495,
+          "low": 56.68320915627018,
+          "points": 168
+        }
+      }
+    ],
+    "week": {
+      "spark": "▄▄▄▃▁▁▁▃▃▃▅████▇",
+      "shape": "chopping sideways",
+      "direction": "flat",
+      "divergent": false,
+      "weekPct": 1.47,
+      "dayPct": -0.3,
+      "rangePct": 4.95,
+      "posInRange": 0.74,
+      "high": 1.0274873074343713,
+      "low": 0.9789813502285561,
+      "points": 168,
+      "coinsCounted": 40,
+      "breadth": {
+        "up": 6,
+        "down": 3,
+        "flat": 31,
+        "divergent": 1
+      },
+      "shapes": {
+        "flat all week": 20,
+        "chopping sideways": 11,
+        "climbing": 5,
+        "falling": 3,
+        "up on the week, sliding back": 1
+      }
+    }
+  },
+  "wallet": null,
+  "data": {
+    "source": "solana-rpc.publicnode.com + coingecko",
+    "asOf": "2026-12-26T19:42:53.577Z",
+    "ageMs": 526,
+    "synthetic": false,
+    "harness": null,
+    "note": null
+  },
+  "note": "read-only — no keys, no signatures, no transactions. not financial advice."
+}

@@ -1,0 +1,348 @@
+{
+  "coins": 50,
+  "bands": [
+    {
+      "band": 0,
+      "name": "the shallows · blue chips",
+      "creatures": 10,
+      "rising": 4,
+      "falling": 6,
+      "medianChange24h": -0.01
+    },
+    {
+      "band": 1,
+      "name": "mid waters · majors",
+      "creatures": 15,
+      "rising": 7,
+      "falling": 8,
+      "medianChange24h": -0.01
+    },
+    {
+      "band": 2,
+      "name": "the deep · small caps",
+      "creatures": 25,
+      "rising": 12,
+      "falling": 13,
+      "medianChange24h": 0
+    }
+  ],
+  "rising": 23,
+  "falling": 27,
+  "biggestGainers": [
+    {
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "price": 187.4,
+      "change24h": 11.24843,
+      "change1h": 1.9278,
+      "change7d": 1.5294,
+      "marketCap": 2199035803,
+      "rank": 37,
+      "trending": true,
+      "trend": {
+        "spark": "█▆▄▂▂▁▁▄▄▄▅▇",
+        "shape": "chopping sideways",
+        "direction": "flat",
+        "divergent": false,
+        "weekPct": -0.42,
+        "dayPct": 5.54,
+        "rangePct": 13.09,
+        "posInRange": 0.91,
+        "high": 179.45192423282748,
+        "low": 158.67366295815205,
+        "points": 168
+      }
+    },
+    {
+      "id": "canton-network",
+      "symbol": "CC",
+      "name": "Canton",
+      "price": 0.089759,
+      "change24h": 4.87738,
+      "change1h": -0.2343,
+      "change7d": 15.1491,
+      "marketCap": 3616026950,
+      "rank": 23,
+      "trending": false,
+      "trend": {
+        "spark": "▁▁▁▁▄▅▃▃▄▅▇█",
+        "shape": "climbing",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 15.28,
+        "dayPct": 3.33,
+        "rangePct": 22.78,
+        "posInRange": 0.85,
+        "high": 0.09224568748387871,
+        "low": 0.07512909014410583,
+        "points": 168
+      }
+    },
+    {
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "price": 33.17,
+      "change24h": 2.86214,
+      "change1h": -0.6787,
+      "change7d": 18.689,
+      "marketCap": 1653322408,
+      "rank": 47,
+      "trending": true,
+      "trend": {
+        "spark": "▁▄▃▁▁▁▂▇█▇▆▇",
+        "shape": "climbing",
+        "direction": "up",
+        "divergent": false,
+        "weekPct": 19.93,
+        "dayPct": 3.44,
+        "rangePct": 22.67,
+        "posInRange": 0.88,
+        "high": 34.286279556694566,
+        "low": 27.95064157885989,
+        "points": 168
+      }
+    },
+    {
+      "id": "figure-heloc",
+      "symbol": "FIGR_HELOC",
+      "name": "Figure Heloc",
+      "price": 1.076,
+      "change24h": 1.60629,
+      "change1h": 1.2172,
+      "change7d": 4.7609,
+      "marketCap": 31020381997,
+      "rank": 8,
+      "trending": false,
+      "trend": {
+        "spark": "▇█▁▁▄▅▅▃▃▅▆█",
+        "shape": "chopping sideways",
+        "direction": "flat",
+        "divergent": false,
+        "weekPct": 1.97,
+        "dayPct": 1.8,
+        "rangePct": 7,
+        "posInRange": 0.88,
+        "high": 1.0710880126935598,
+        "low": 1.0010469180368682,
+        "points": 119
+      }
+    },
+    {
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "price": 4.48,
+      "change24h": 1.44841,
+      "change1h": 0.266,
+      "change7d": 0.7901,
+      "marketCap": 2709863661,
+      "rank": 28,
+      "trending": true,
+      "trend": {
+        "spark": "█▇▅▂▁▂▁▅▇█▆▆",
+        "shape": "chopping sideways",
+        "direction": "flat",
+        "divergent": false,
+        "weekPct": 0.39,
+        "dayPct": 1.11,
+        "rangePct": 10.03,
+        "posInRange": 0.71,
+        "high": 4.588478626496355,
+        "low": 4.170386549712737,
+        "points": 168
+      }
+    }
+  ],
+  "biggestLosers": [
+    {
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
+      "price": 389.63,
+      "change24h": -3.57284,
+      "change1h": -2.3064,
+      "change7d": 2.7148,
+      "marketCap": 7343044572,
+      "rank": 15,
+      "trending": false,
+      "trend": {
+        "spark": "▄▄▃▃▃▃▁▃▄▆██",
+        "shape": "up on the week, sliding back",
+        "direction": "up",
+        "divergent": true,
+        "weekPct": 6.43,
+        "dayPct": -1.05,
+        "rangePct": 18.33,
+        "posInRange": 0.66,
+        "high": 417.18204411104335,
+        "low": 352.5449457319162,
+        "points": 168
+      }
+    },
+    {
+      "id": "avalanche-2",
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "price": 5.75,
+      "change24h": -2.54857,
+      "change1h": 0.4852,
+      "change7d": -5.3287,
+      "marketCap": 2568305319,
+      "rank": 29,
+      "trending": false,
+      "trend": {
+        "spark": "█▇▅▂▁▁▁▄▆▇▅▂",
+        "shape": "falling",
+        "direction": "down",
+        "divergent": false,
+        "weekPct": -6.09,
+        "dayPct": -2.91,
+        "rangePct": 10.69,
+        "posInRange": 0.3,
+        "high": 6.144832905358865,
+        "low": 5.55160105952156,
+        "points": 168
+      }
+    },
+    {
+      "id": "sui",
+      "symbol": "SUI",
+      "name": "Sui",
+      "price": 0.571821,
+      "change24h": -1.77495,
+      "change1h": 0.7304,
+      "change7d": -4.0107,
+      "marketCap": 2378505205,
+      "rank": 35,
+      "trending": false,
+      "trend": {
+        "spark": "█▇▅▂▁▂▂▃▅▇▅▄",
+        "shape": "falling",
+        "direction": "down",
+        "divergent": false,
+        "weekPct": -5.17,
+        "dayPct": -2.31,
+        "rangePct": 12.02,
+        "posInRange": 0.35,
+        "high": 0.6111247714242816,
+        "low": 0.5455684098584613,
+        "points": 168
+      }
+    },
+    {
+      "id": "stellar",
+      "symbol": "XLM",
+      "name": "Stellar",
+      "price": 0.115777,
+      "change24h": -1.74906,
+      "change1h": 0.6413,
+      "change7d": -2.2794,
+      "marketCap": 4142205812,
+      "rank": 21,
+      "trending": false,
+      "trend": {
+        "spark": "▇▆▃▁▁▂▃▄▇█▇▄",
+        "shape": "falling",
+        "direction": "down",
+        "divergent": false,
+        "weekPct": -2.93,
+        "dayPct": -1.99,
+        "rangePct": 9.99,
+        "posInRange": 0.47,
+        "high": 0.12118775708908656,
+        "low": 0.1101819533730806,
+        "points": 168
+      }
+    },
+    {
+      "id": "dogecoin",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "price": 0.04913658,
+      "change24h": -1.58982,
+      "change1h": 0.4362,
+      "change7d": -0.3713,
+      "marketCap": 7724839884,
+      "rank": 14,
+      "trending": false,
+      "trend": {
+        "spark": "▆▆▂▁▁▆▅▇██▇▅",
+        "shape": "chopping sideways",
+        "direction": "flat",
+        "divergent": false,
+        "weekPct": -1.01,
+        "dayPct": -1.66,
+        "rangePct": 10.21,
+        "posInRange": 0.47,
+        "high": 0.05164040050244678,
+        "low": 0.046854811312441284,
+        "points": 168
+      }
+    }
+  ],
+  "trending": [
+    "official-trump",
+    "tau-fa",
+    "ripple",
+    "bittensor",
+    "ethereum",
+    "bitcoin",
+    "starknet",
+    "zcash",
+    "pump-fun",
+    "hyperliquid",
+    "venice-token",
+    "uniswap",
+    "pons",
+    "solana",
+    "skyai"
+  ],
+  "mood": {
+    "value": 15,
+    "emoji": "😱"
+  },
+  "week": {
+    "spark": "▁▁▁▃▃▂▃▄▆▇▇█▇█▇▇",
+    "shape": "up on the week, sliding back",
+    "direction": "up",
+    "divergent": true,
+    "weekPct": 3.57,
+    "dayPct": -0.88,
+    "rangePct": 5.59,
+    "posInRange": 0.78,
+    "high": 1.0479357738305533,
+    "low": 0.9924651717820282,
+    "points": 119,
+    "coinsCounted": 50,
+    "breadth": {
+      "up": 10,
+      "down": 12,
+      "flat": 28,
+      "divergent": 2
+    },
+    "shapes": {
+      "climbing": 8,
+      "flat all week": 15,
+      "chopping sideways": 13,
+      "climbing, at its weekly high": 1,
+      "up on the week, sliding back": 1,
+      "falling": 11,
+      "down on the week, bouncing": 1
+    }
+  },
+  "global": {
+    "totalMcap": 1795138838114.406,
+    "change24h": -4.426179695566932
+  },
+  "data": {
+    "source": "coingecko",
+    "asOf": "2026-12-26T19:42:53.547Z",
+    "ageMs": 302,
+    "synthetic": false,
+    "harness": null,
+    "note": null
+  },
+  "note": "market data only — no trading, no custody, not financial advice"
+}
