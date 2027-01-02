@@ -1,0 +1,36 @@
+the reef — the live crypto market, as an ocean
+
+source: coingecko · 2027-01-02T07:14:44.518Z, 30s ago
+
+50 creatures. 15 rising, 35 falling.
+mood: 12 😱
+total market $1.72T · -8.10% 24h
+heartbeat: n/a — a snapshot has no socket; the live trade pulses only exist in a browser
+
+depth bands (size = market cap · colour = 24h move · twitch = volatility)
+  the shallows · blue chips
+     10 creatures  ████················  2 up / 8 down · median -3.01%
+  mid waters · majors
+     15 creatures  ████················  3 up / 12 down · median -4.43%
+  the deep · small caps
+     25 creatures  ████████············  10 up / 15 down · median -0.57%
+
+the week — 7 days, hourly, 50 of them
+  the reef as one creature  ▄▄▃▁▂▄▃▅██▄▄▅▆▆▁  -2.04% — falling, at its weekly low
+  6 up · 24 down · 20 sideways · 6 spent the week going one way and today the other
+
+biggest movers
+  ↑ FIGR_HEL…   +2.74%  $1.07        ▇▁▁▃▄▃▂▂▃▄▄█
+  ↑ QNT         +1.10%  $115.05      ▆▆▅▂▃▄▁▁▄▂▂█  ← 7d: down on the week, bouncing  🔥 trending
+  ↑ VVV         +1.02%  $35.63       ▁▁▁▁▆█▆▆▆▄▅█
+  ↑ USDY        +0.05%  $1.16        ▁▂▁▂▅▄▂▁██▆▃
+  ↑ EURSAFO     +0.05%  $1.08        ███▇▆▆▄▃▃▁▁▁
+  ↓ ZEC        -11.39%  $902.09      ▁▁▁▁▁▂▄▆███▇  ← 7d: spiked and gave most of it back  🔥 trending
+  ↓ UNI         -6.54%  $4.50        ▁▂▃▁▂▄▂▅█▆▆▄  ← 7d: spiked and gave most of it back
+  ↓ CC          -6.00%  $0.0978      ▂▂▂▁▁▃▃▆███▆  ← 7d: up on the week, sliding back
+  ↓ SUI         -5.86%  $0.5203      ███▃▃▄▃▃▇▃▄▁
+  ↓ DOGE        -5.80%  $0.0438      ██▇▅▅▄▃▄▆▄▃▁
+
+trending on coingecko: zcash, bitcoin, bittensor, magma-finance, solana, pi-network, starknet, avantis
+
+market data only — no trading, no custody, not financial advice
